@@ -10,7 +10,7 @@ exercises: 50
 - Employ for loops to automate data analysis.
 - Write unique filenames in Python.
 - Build reusable code in Python.
-- Write functions using conditional statements (if, then, else).
+- Write functions using conditional statements (`if`, `elif`, `else`).
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
