@@ -185,6 +185,18 @@ surveys_df
 
 which prints contents like above.
 
+Pandas displays missing values in this table as `NaN` (short for “Not a
+Number”). For example, `NaN` in `weight` means there is no recorded weight
+for that survey row. A recorded weight of `0` would appear as `0.0`.
+
+To count the missing weights, use:
+
+```python
+surveys_df["weight"].isna().sum()
+```
+
+`isna()` identifies the missing entries, and `sum()` counts them.
+
 Note: if the output is too wide to print on your narrow terminal window, you may see something
 slightly different as the large set of data scrolls past. You may see simply the last column
 of data:
