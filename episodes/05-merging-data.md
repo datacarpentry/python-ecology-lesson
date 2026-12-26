@@ -91,7 +91,7 @@ one DataFrame to another.  Let's grab two subsets of our data to see how this
 works.
 
 ```python
-# Read in first 10 lines of surveys table
+# Select the first 10 rows of the surveys DataFrame
 survey_sub = surveys_df.head(10)
 # Grab the last 10 rows
 survey_sub_last10 = surveys_df.tail(10)
@@ -226,7 +226,7 @@ subset to work with. We'll use the `.head()` method to do this. We'll also read
 in a subset of the species table.
 
 ```python
-# Read in first 10 lines of surveys table
+# Select the first 10 rows of the surveys DataFrame
 survey_sub = surveys_df.head(10)
 
 # Import a small subset of the species data designed for this part of the lesson.
