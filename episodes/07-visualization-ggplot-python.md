@@ -285,9 +285,9 @@ operator:
 
 ## Challenge - Bar plot adaptations
 
-Adapt the bar plot of the previous exercise by mapping the `sex` variable to
-the color fill of the bar chart. Change the `scale` of the color fill by
-providing the colors `blue` and `orange` manually
+Adapt the bar plot from the [previous exercise](#challenge---bar-chart) by
+mapping the `sex` variable to the color fill of the bar chart. Change the
+`scale` of the color fill by providing the colors `blue` and `orange` manually
 (see [API reference][plotnine-api] to find the appropriate function).
 
 :::::::::::::::  solution
